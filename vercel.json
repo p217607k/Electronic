@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "django",
+  "buildCommand": "python prepare_demo.py",
+  "env": {
+    "DJANGO_SETTINGS_MODULE": "vercel_settings"
+  }
+}

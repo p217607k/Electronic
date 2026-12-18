@@ -1,0 +1,347 @@
+[
+  {
+    "model": "myapp.categories",
+    "pk": 1,
+    "fields": {
+      "name": "Mobile  Accessories"
+    }
+  },
+  {
+    "model": "myapp.categories",
+    "pk": 2,
+    "fields": {
+      "name": "Leptop Accessories"
+    }
+  },
+  {
+    "model": "myapp.brand",
+    "pk": 1,
+    "fields": {
+      "name": "Samsung"
+    }
+  },
+  {
+    "model": "myapp.brand",
+    "pk": 2,
+    "fields": {
+      "name": "Lenova"
+    }
+  },
+  {
+    "model": "myapp.brand",
+    "pk": 3,
+    "fields": {
+      "name": "HP 14s, 11th Gen Intel Core"
+    }
+  },
+  {
+    "model": "myapp.color",
+    "pk": 1,
+    "fields": {
+      "name": "light blue",
+      "code": "#ADD8E6"
+    }
+  },
+  {
+    "model": "myapp.color",
+    "pk": 2,
+    "fields": {
+      "name": "arctical grey",
+      "code": "#FF0000"
+    }
+  },
+  {
+    "model": "myapp.filter_price",
+    "pk": 1,
+    "fields": {
+      "price": "200 T0 500"
+    }
+  },
+  {
+    "model": "myapp.filter_price",
+    "pk": 2,
+    "fields": {
+      "price": "5000 T0 10000"
+    }
+  },
+  {
+    "model": "myapp.product",
+    "pk": 4,
+    "fields": {
+      "unique_id": "7520221024234",
+      "image": "Electronic/mega/mo1.jpg",
+      "name": "Samsung Galaxy M33 5G",
+      "price": 16999,
+      "condition": "New",
+      "stock": "In Stack",
+      "dec": "<form action=\"https://www.amazon.in/gp/product\" id=\"twister\" method=\"get\">\r\n<p>Size name:&nbsp;15 inch Screen</p>\r\n\r\n<p>Pattern name:&nbsp;Laptop</p>\r\n</form>\r\n\r\n<table>\r\n\t<tbody>\r\n\t\t<tr>\r\n\t\t\t<td>Brand</td>\r\n\t\t\t<td>HP</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Model Name</td>\r\n\t\t\t<td>15s-fr2511TU</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Screen Size</td>\r\n\t\t\t<td>15.6 Inches</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Colour</td>\r\n\t\t\t<td>Natural Silver</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>RAM Memory Installed Size</td>\r\n\t\t\t<td>8 GB</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Operating System</td>\r\n\t\t\t<td>Windows 11 Home</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Special Feature</td>\r\n\t\t\t<td>Micro-Edge Display</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Graphics Card Description</td>\r\n\t\t\t<td>Integrated</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>CPU Speed</td>\r\n\t\t\t<td>4.1 GHz</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Hard Disk Description</td>\r\n\t\t\t<td>SSD</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>",
+      "statu": "Public",
+      "brand": 1,
+      "category": 1,
+      "color": 1,
+      "filter_price": 1,
+      "datetime": "2022-10-24 11:19:57Z",
+      "information": "<form action=\"https://www.amazon.in/gp/product\" id=\"twister\" method=\"get\">\r\n<p>Size name:&nbsp;15 inch Screen</p>\r\n\r\n<p>Pattern name:&nbsp;Laptop</p>\r\n</form>\r\n\r\n<table>\r\n\t<tbody>\r\n\t\t<tr>\r\n\t\t\t<td>Brand</td>\r\n\t\t\t<td>HP</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Model Name</td>\r\n\t\t\t<td>15s-fr2511TU</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Screen Size</td>\r\n\t\t\t<td>15.6 Inches</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Colour</td>\r\n\t\t\t<td>Natural Silver</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>RAM Memory Installed Size</td>\r\n\t\t\t<td>8 GB</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Operating System</td>\r\n\t\t\t<td>Windows 11 Home</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Special Feature</td>\r\n\t\t\t<td>Micro-Edge Display</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Graphics Card Description</td>\r\n\t\t\t<td>Integrated</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>CPU Speed</td>\r\n\t\t\t<td>4.1 GHz</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Hard Disk Description</td>\r\n\t\t\t<td>SSD</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>"
+    }
+  },
+  {
+    "model": "myapp.product",
+    "pk": 5,
+    "fields": {
+      "unique_id": "7520221024235",
+      "image": "Electronic/mega/mo1_AXaM04q.jpeg",
+      "name": "Lava X2 (2GB RAM, 32GB Storage)",
+      "price": 6999,
+      "condition": "Old",
+      "stock": "In Stack",
+      "dec": "<h1>About this item</h1>\r\n\r\n<ul>\r\n\t<li>6000mAh lithium-ion battery, 1 year manufacturer warranty for device and 6 months manufacturer warranty for in-box accessories including batteries from the date of purchase</li>\r\n\t<li>Upto 12GB RAM with RAM Plus | 128GB internal memory expandable up to 1TB| Dual Sim (Nano)</li>\r\n\t<li>50MP+5MP+2MP Triple camera setup- True 50MP (F1.8) main camera +5MP(F2.2)+ 2MP (F2.4) | 8MP (F2.2) front cam</li>\r\n\t<li>Android 12,One UI Core 4 with a powerful Octa Core Processor</li>\r\n\t<li>16.72 centimeters (6.6-inch) FHD+ LCD - infinity O Display, FHD+ resolution with 1080 x 2408 pixels resolution, 401 PPI with 16M color</li>\r\n</ul>\r\n\r\n<p>&rsaquo;&nbsp;<a href=\"https://www.amazon.in/Samsung-Galaxy-Storage-6000mAh-Battery/dp/B0B4F2XCK3/ref=sr_1_6?crid=28HMU0EIVXARB&amp;keywords=mobile&amp;qid=1666717402&amp;qu=eyJxc2MiOiI4LjI5IiwicXNhIjoiNy44OSIsInFzcCI6IjYuODgifQ%3D%3D&amp;sprefix=%2Caps%2C268&amp;sr=8-6&amp;th=1#productDetails\" id=\"seeMoreDetailsLink\">See more product details</a></p>",
+      "statu": "Public",
+      "brand": 2,
+      "category": 1,
+      "color": 1,
+      "filter_price": 2,
+      "datetime": "2022-10-24 11:26:14Z",
+      "information": "<table>\r\n\t<tbody>\r\n\t\t<tr>\r\n\t\t\t<td>Brand</td>\r\n\t\t\t<td>Samsung</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Model Name</td>\r\n\t\t\t<td>Samsung Galaxy M13</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>OS</td>\r\n\t\t\t<td>Android 12.0</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Cellular Technology</td>\r\n\t\t\t<td>4G</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Memory Storage Capacity</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>"
+    }
+  },
+  {
+    "model": "myapp.product",
+    "pk": 6,
+    "fields": {
+      "unique_id": "7520221024236",
+      "image": "Electronic/mega/lep_xTQjIAU.jpg",
+      "name": "HP 14s, 11th Gen Intel Core i3-1115G4, 8GB RAM/256GB SSD 14-inch",
+      "price": 37990,
+      "condition": "New",
+      "stock": "In Stack",
+      "dec": "<h1>About this item</h1>\r\n\r\n<ul>\r\n\t<li>Do Check Partner offer section for Exciting offers from HP</li>\r\n\t<li>Processor:Intel Core i3-1115G4(up to 4.1 GHz with Intel Turbo Boost Technology(2g),6 MB L3 cache, 2 cores)|Memory: 8 GB DDR4-3200 SDRAM (1 x 8 GB)| Storage: 256 GB PCIe NVMe M.2 SSD</li>\r\n\t<li>Display &amp; Graphics : 35.6 cm (14&quot;) diagonal, FHD, micro-edge,anti-glare, 250 nits, 141 ppi, 45%NTSC |Graphics: Intel UHD Graphics</li>\r\n\t<li>Operating System &amp; Preinstalled Software: Windows 11 Home 64 Plus Single Language | Microsoft Office Home &amp; Student 2021| McAfee LiveSafe (30 days free trial as default) |Pre-installed Alexa built-in- Your life simplified with Alexa. Just ask Alexa to check your calendar, create to-do lists, shopping lists, play music, set reminders, get latest news and control smart home.</li>\r\n\t<li>Ports: 1 SuperSpeed USB Type-C 5Gbps signaling rate, 2 SuperSpeed USB Type-A 5Gbps signaling rate, 1 headphone/microphone combo, 1 AC smart pin, 1 HDMI 1.4b</li>\r\n</ul>",
+      "statu": "Public",
+      "brand": 1,
+      "category": 2,
+      "color": 2,
+      "filter_price": 2,
+      "datetime": "2022-10-24 11:30:59Z",
+      "information": "<table>\r\n\t<tbody>\r\n\t\t<tr>\r\n\t\t\t<td>Brand</td>\r\n\t\t\t<td>HP</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Series</td>\r\n\t\t\t<td>14s-dy2507TU</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Screen Size</td>\r\n\t\t\t<td>14 Inches</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Colour</td>\r\n\t\t\t<td>Natural Silver</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>CPU Model</td>\r\n\t\t\t<td>Core i3</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>RAM Memory Installed Size</td>\r\n\t\t\t<td>8 GB</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Operating System</td>\r\n\t\t\t<td>Windows 11 Home</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Special Feature</td>\r\n\t\t\t<td>FHD, Anti- Glare, Micro-Edge Display</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Graphics Card Description</td>\r\n\t\t\t<td>Integrated</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>CPU Speed</td>\r\n\t\t\t<td>4.1 GHz</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>"
+    }
+  },
+  {
+    "model": "myapp.product",
+    "pk": 7,
+    "fields": {
+      "unique_id": "7520221024237",
+      "image": "Electronic/mega/lep2.jpg",
+      "name": "Leptop",
+      "price": 37990,
+      "condition": "Old",
+      "stock": "In Stack",
+      "dec": "<p>About this item Do Check Partner offer section for Exciting offers from HP Processor:Intel Core i3-1115G4(up to 4.1 GHz with Intel Turbo Boost Technology(2g),6 MB L3 cache, 2 cores)|Memory: 8 GB DDR4-3200 SDRAM (1 x 8 GB)| Storage: 256 GB</p>",
+      "statu": "Public",
+      "brand": 3,
+      "category": 2,
+      "color": 2,
+      "filter_price": 2,
+      "datetime": "2022-10-24 12:07:17Z",
+      "information": "<form action=\"https://www.amazon.in/gp/product\" id=\"twister\" method=\"get\">\r\n<p>Colour:&nbsp;Mystery Black</p>\r\n\r\n<p>Size name:&nbsp;6GB</p>\r\n\r\n<p>Style name:&nbsp;With Offer</p>\r\n\r\n<p>Pattern name:&nbsp;OPPO A31</p>\r\n</form>\r\n\r\n<table>\r\n\t<tbody>\r\n\t\t<tr>\r\n\t\t\t<td>Brand</td>\r\n\t\t\t<td>Oppo</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Model Name</td>\r\n\t\t\t<td>CPH2015</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Network Service Provider</td>\r\n\t\t\t<td>WhatsApp SIM</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>OS</td>\r\n\t\t\t<td>Android 9.0</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td>Cellular Technology</td>\r\n\t\t\t<td>4G</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>"
+    }
+  },
+  {
+    "model": "myapp.images",
+    "pk": 7,
+    "fields": {
+      "image": "Electronic/mega/lep2_SK5eiHz.jpg",
+      "product": 4
+    }
+  },
+  {
+    "model": "myapp.images",
+    "pk": 8,
+    "fields": {
+      "image": "Electronic/mega/lep_sy74moi.jpg",
+      "product": 4
+    }
+  },
+  {
+    "model": "myapp.images",
+    "pk": 9,
+    "fields": {
+      "image": "Electronic/mega/mobile.jpg",
+      "product": 4
+    }
+  },
+  {
+    "model": "myapp.images",
+    "pk": 10,
+    "fields": {
+      "image": "Electronic/mega/mo_I9V4okt.jpg",
+      "product": 5
+    }
+  },
+  {
+    "model": "myapp.images",
+    "pk": 11,
+    "fields": {
+      "image": "Electronic/mega/mo1_63pHr5X.jpeg",
+      "product": 5
+    }
+  },
+  {
+    "model": "myapp.images",
+    "pk": 12,
+    "fields": {
+      "image": "Electronic/mega/mobile_RXWDElc.jpg",
+      "product": 5
+    }
+  },
+  {
+    "model": "myapp.images",
+    "pk": 13,
+    "fields": {
+      "image": "Electronic/mega/lep_IM7IQyS.jpg",
+      "product": 6
+    }
+  },
+  {
+    "model": "myapp.images",
+    "pk": 14,
+    "fields": {
+      "image": "Electronic/mega/lep1.jpg",
+      "product": 6
+    }
+  },
+  {
+    "model": "myapp.images",
+    "pk": 15,
+    "fields": {
+      "image": "Electronic/mega/lep_gCZElTh.jpg",
+      "product": 6
+    }
+  },
+  {
+    "model": "myapp.images",
+    "pk": 16,
+    "fields": {
+      "image": "Electronic/mega/lep2_RXsAPuP.jpg",
+      "product": 7
+    }
+  },
+  {
+    "model": "myapp.images",
+    "pk": 17,
+    "fields": {
+      "image": "Electronic/mega/lep2_VVtQf3m.jpg",
+      "product": 7
+    }
+  },
+  {
+    "model": "myapp.images",
+    "pk": 18,
+    "fields": {
+      "image": "Electronic/mega/lep_XAY8rsV.jpg",
+      "product": 7
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 4,
+    "fields": {
+      "name": "accessories",
+      "product": 4
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 5,
+    "fields": {
+      "name": "mobile accessories",
+      "product": 4
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 6,
+    "fields": {
+      "name": "mobile accessories",
+      "product": 4
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 7,
+    "fields": {
+      "name": "accessories",
+      "product": 5
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 8,
+    "fields": {
+      "name": "mobile accessories",
+      "product": 5
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 9,
+    "fields": {
+      "name": "mobile accessories",
+      "product": 5
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 10,
+    "fields": {
+      "name": "accessories",
+      "product": 6
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 11,
+    "fields": {
+      "name": "leptop accessories",
+      "product": 6
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 12,
+    "fields": {
+      "name": "leptop accessories",
+      "product": 6
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 13,
+    "fields": {
+      "name": "accessories",
+      "product": 7
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 14,
+    "fields": {
+      "name": "leptop accessories",
+      "product": 4
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 15,
+    "fields": {
+      "name": "leptop accessories",
+      "product": 4
+    }
+  },
+  {
+    "model": "myapp.tag",
+    "pk": 16,
+    "fields": {
+      "name": "sumsung",
+      "product": 4
+    }
+  }
+]
