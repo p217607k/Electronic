@@ -14,8 +14,11 @@ RAZOR_KEY_SECRET = ''
 
 
 ALLOWED_HOSTS = os.environ.get('DJANGO_ALLOWED_HOSTS', 'localhost,127.0.0.1,.vercel.app').split(',')
-STATICFILES_DIRS = [BASE_DIR / 'staticfile']
+STATICFILES_DIRS = [BASE_DIR / 'staticfile', ('catalogue', BASE_DIR / 'media')]
 STATIC_ROOT = BASE_DIR / 'static_collected'
+# Product photographs are immutable catalogue assets in this preview. Collect
+# them with the other static files so Vercel serves them from its CDN.
+MEDIA_URL = '/static/catalogue/'
 ROOT_URLCONF = 'vercel_urls'
 WSGI_APPLICATION = 'app.application'
 EMAIL_HOST_USER = ''
